@@ -1,0 +1,27 @@
+@media (min-width: 720px){
+  .hero-grid{ grid-template-columns: 1.15fr .85fr; align-items: start; }
+
+  .site-nav{
+    position:static;
+    display:flex !important;
+    padding:0;
+    background: transparent;
+    border:0;
+    box-shadow:none;
+    gap: 4px;
+    align-items:center;
+  }
+  .site-nav a{ padding: 10px 12px; }
+  .nav-toggle{ display:none; }
+
+  .projects-grid{ grid-template-columns: repeat(2, 1fr); }
+  .two-col{ grid-template-columns: repeat(2, 1fr); }
+
+  .hero-bento{ grid-template-columns: 1fr; }
+}
+
+@media (min-width: 1024px){
+  .projects-grid{ grid-template-columns: repeat(3, 1fr); }
+  .section{ padding: 46px 0; }
+  .hero{ padding-top: 110px; }
+}
